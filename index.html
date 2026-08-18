@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Amrish Clinic & Heart Centre | Bokaro</title>
+<meta name="description" content="Dr. Amrish Clinic and Heart Centre, Sector 4, Bokaro Steel City, Jharkhand. Appointment enquiries and clinic information.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#17233c;line-height:1.6;background:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+:root{--blue:#123d78;--dark:#092b55;--red:#e53935;--light:#f4f8fd;--muted:#667085;--border:#e5ebf2}
+.container{width:92%;max-width:1160px;margin:auto}
+.top{background:var(--dark);color:#fff;padding:8px 0;font-size:13px}
+.top .container{display:flex;justify-content:space-between}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--border)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--blue);font-size:19px}
+.logo-icon{width:43px;height:43px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:23px}
+.logo small{display:block;color:var(--red);font-size:10px;letter-spacing:.4px}
+.links{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:700;color:#536176}
+.links a:hover{color:var(--red)}
+.call{background:var(--blue);color:#fff!important;padding:11px 16px;border-radius:10px}
+.menu{display:none;border:0;background:#edf5ff;color:var(--blue);font-size:22px;padding:8px 12px;border-radius:9px}
+.hero{background:linear-gradient(135deg,#f5faff,#fff);padding:70px 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+.badge{display:inline-block;background:#eaf3ff;color:var(--blue);border-radius:30px;padding:7px 13px;font-size:11px;font-weight:800;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(42px,6vw,66px);line-height:1.04;color:var(--dark);letter-spacing:-2px;margin-bottom:20px}
+h1 span,h2 span{color:var(--red)}
+.hero p{color:var(--muted);font-size:17px;max-width:590px;margin-bottom:27px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 20px;border-radius:11px;font-size:14px;font-weight:800;border:0;cursor:pointer}
+.primary{background:var(--red);color:#fff}
+.secondary{background:#fff;color:var(--blue);border:1px solid var(--border)}
+.visual{min-height:450px;border-radius:28px;background:radial-gradient(circle at center,#fff 0,#dcecff 100%);border:1px solid #dce8f4;position:relative;display:grid;place-items:center;box-shadow:0 20px 50px #123d7812}
+.heart{width:190px;height:190px;background:linear-gradient(135deg,#e53935,#ff7777);transform:rotate(-45deg);border-radius:50% 50% 45% 50%;position:relative;box-shadow:0 25px 40px #e5393540}
+.heart:before,.heart:after{content:"";position:absolute;background:inherit;border-radius:50%;width:190px;height:190px}
+.heart:before{top:-95px;left:0}.heart:after{left:95px;top:0}
+.ecg{position:absolute;z-index:2;width:75%;height:4px;background:#fff;box-shadow:0 0 12px #fff}
+.float{position:absolute;bottom:25px;left:-20px;background:var(--blue);color:#fff;padding:17px 20px;border-radius:15px;box-shadow:0 15px 30px #092b5540}
+section{padding:80px 0}
+.heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.heading small{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:1.5px}
+.heading h2{font-size:38px;line-height:1.15;color:var(--dark);margin:8px 0 12px}
+.heading p{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:26px;background:#fff;border:1px solid var(--border);border-radius:17px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #123d7810}
+.icon{width:50px;height:50px;border-radius:14px;background:#edf5ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:15px}
+.card:nth-child(even) .icon{background:#fff0f0;color:var(--red)}
+.card h3{color:var(--dark);font-size:17px;margin-bottom:6px}.card p{font-size:13px;color:var(--muted)}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.clinic-art{height:420px;border-radius:25px;background:linear-gradient(#e7f3ff,#fff);position:relative;overflow:hidden;border:1px solid #dce8f4}
+.building{position:absolute;left:12%;right:12%;bottom:0;height:70%;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 20px 40px #123d7815}
+.sign{margin:30px auto;width:78%;background:var(--blue);color:#fff;text-align:center;padding:14px;border-radius:10px;font-weight:800}
+.sign small{display:block;color:#ff8585}.windows{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px}.window{height:90px;background:#e9f5ff;border:5px solid #d7e8f7;border-radius:7px}
+.about h2{font-size:40px;color:var(--dark);line-height:1.15;margin:7px 0 16px}.about p{color:var(--muted);margin-bottom:13px;font-size:14px}
+.checks{list-style:none;margin:22px 0}.checks li{margin:9px 0;font-size:14px;color:#45536a}.checks li:before{content:"✓";display:inline-grid;place-items:center;width:21px;height:21px;background:#e8f3ff;color:var(--blue);border-radius:50%;margin-right:9px;font-weight:bold}
+.reviews{background:#fff}
+.note{background:#fff8e7;border:1px solid #f0dda9;color:#75591e;padding:10px 14px;border-radius:10px;font-size:12px;text-align:center;margin:-20px auto 30px;max-width:720px}
+.stars{color:#f5b301;letter-spacing:2px;margin-bottom:12px}
+.reviewer{display:flex;gap:10px;align-items:center;margin-top:18px}.avatar{width:38px;height:38px;border-radius:50%;background:#edf5ff;display:grid;place-items:center;color:var(--blue);font-weight:bold}.reviewer small{display:block;color:#98a2b3;font-size:10px}
+.booking{background:linear-gradient(135deg,#092b55,#164b88);color:#fff}
+.booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}
+.booking h2{font-size:40px;line-height:1.15;margin:8px 0 15px}.booking p{color:#ffffffb8;font-size:14px}
+.contact{margin-top:22px}.contact div{margin:14px 0}.contact small{display:block;color:#ffffff80}.contact strong{font-size:14px}
+.form{background:#fff;padding:30px;border-radius:20px;color:var(--dark)}
+.form h3{font-size:21px}.form>p{color:var(--muted);margin:3px 0 20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.full{grid-column:1/-1}
+label{display:block;font-size:11px;font-weight:800;color:#344054;margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #dfe5ed;border-radius:9px;outline:0;font:inherit;font-size:13px}
+textarea{min-height:90px;resize:vertical}.submit{width:100%;margin-top:8px}.disclaimer{text-align:center;color:#98a2b3;font-size:9px;margin-top:9px}
+.location{background:#f8fafc}.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.location-card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px}.location-card h3{margin-bottom:12px;color:var(--dark)}.address{color:var(--muted);font-size:14px;margin-bottom:17px}.plus{background:#edf5ff;color:var(--blue);padding:11px;border-radius:9px;font-size:12px;font-weight:800;margin-bottom:17px}.map{width:100%;height:330px;border:0;border-radius:13px}
+footer{background:#071d3b;color:#fff;padding:45px 0 20px}.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .8fr;gap:40px;padding-bottom:30px;border-bottom:1px solid #ffffff18}.footer h3{margin-bottom:8px}.footer p,.footer li{color:#ffffff91;font-size:12px}.footer ul{list-style:none}.footer li{margin:7px 0}.copyright{padding-top:18px;color:#ffffff66;font-size:10px;display:flex;justify-content:space-between}
+.whatsapp{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:24px;z-index:50;box-shadow:0 10px 25px #25d36655}
+@media(max-width:850px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;border-bottom:1px solid var(--border)}.links.active{display:flex}.menu{display:block}.hero-grid,.about-grid,.booking-grid{grid-template-columns:1fr}.hero{padding:50px 0}.visual{max-width:650px;margin:auto}.cards{grid-template-columns:repeat(2,1fr)}.location-grid,.footer-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.top .container{justify-content:center}.top span{display:none}.nav{height:68px}.links{top:68px}.hero h1{font-size:43px}.hero p{font-size:15px}.visual{min-height:350px}.heart,.heart:before,.heart:after{width:145px;height:145px}.heart:before{top:-72px}.heart:after{left:72px}.float{left:12px;bottom:12px}.cards{grid-template-columns:1fr}section{padding:60px 0}.heading h2,.about h2,.booking h2{font-size:31px}.clinic-art{height:330px}.window{height:65px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.form{padding:21px}.copyright{flex-direction:column;gap:7px}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="container"><span>Your heart. Your health. Your priority.</span><a href="tel:+919288350401">📞 09288350401</a></div></div>
+
+<header>
+<div class="container nav">
+<a class="logo" href="#home"><div class="logo-icon">♥</div><div>Dr. Amrish<small>Clinic and Heart Centre</small></div></a>
+<button class="menu" id="menu">☰</button>
+<nav class="links" id="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#booking">Appointment</a><a href="#location">Contact</a>
+<a class="call" href="tel:+919288350401">📞 Call Now</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<div class="badge">♥ Heart Care & Clinical Consultation</div>
+<h1>Your Heart,<br>Our <span>Priority.</span></h1>
+<p>Welcome to Dr. Amrish Clinic and Heart Centre in Sector 4, Bokaro Steel City. Contact the clinic for consultations and appointment enquiries.</p>
+<div class="buttons"><a class="btn primary" href="#booking">📅 Book Appointment</a><a class="btn secondary" href="tel:+919288350401">📞 Call Clinic</a></div>
+</div>
+<div class="visual"><div class="heart"><div class="ecg"></div></div><div class="float">📍<br><small>Clinic Location</small><br><strong>Sector 4, Bokaro Steel City</strong></div></div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="heading"><small>Our Care</small><h2>Healthcare designed around you</h2><p>Demo service content. Replace with the clinic's confirmed services before publishing.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">♥</div><h3>Cardiac Consultation</h3><p>Consultation and evaluation for heart-related health concerns.</p></div>
+<div class="card"><div class="icon">〽</div><h3>ECG</h3><p>ECG-related diagnostic services can be listed here if offered.</p></div>
+<div class="card"><div class="icon">+</div><h3>Heart Health Check</h3><p>Preventive heart-health assessment and consultation.</p></div>
+<div class="card"><div class="icon">♥</div><h3>Blood Pressure Care</h3><p>Consultation and support for blood pressure management.</p></div>
+<div class="card"><div class="icon">◉</div><h3>Health Consultation</h3><p>Discuss health concerns and understand appropriate next steps.</p></div>
+<div class="card"><div class="icon">✓</div><h3>Follow-up Consultation</h3><p>Follow-up appointments and continued patient care.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-grid">
+<div class="clinic-art"><div class="building"><div class="sign">Dr. Amrish Clinic<small>& Heart Centre</small></div><div class="windows"><div class="window"></div><div class="window"></div><div class="window"></div></div></div></div>
+<div>
+<small style="color:#e53935;font-weight:800;letter-spacing:1.5px;text-transform:uppercase">About The Clinic</small>
+<h2>Caring for your <span>heart & health.</span></h2>
+<p>Dr. Amrish Clinic and Heart Centre is located in Sector 4, Bokaro Steel City, Jharkhand.</p>
+<p>This website makes it easier for patients to discover the clinic, contact the centre and request an appointment.</p>
+<ul class="checks"><li>Patient-focused consultation experience</li><li>Convenient Sector 4 location</li><li>Easy appointment enquiry</li><li>Direct phone contact with the clinic</li></ul>
+<a class="btn primary" href="#booking">Book an Appointment →</a>
+</div>
+</div>
+</section>
+
+<section id="reviews">
+<div class="container">
+<div class="heading"><small>Patient Reviews</small><h2>What patients say</h2><p>Build trust by displaying genuine patient feedback.</p></div>
+<div class="note">⚠ Demo content: replace these placeholders with verified reviews approved by the clinic.</div>
+<div class="cards">
+<div class="card"><div class="stars">★★★★★</div><p>“Add a genuine patient review here describing their experience with the clinic.”</p><div class="reviewer"><div class="avatar">P</div><div><strong>Patient Name</strong><small>Verified patient review</small></div></div></div>
+<div class="card"><div class="stars">★★★★★</div><p>“Replace this text with an authentic review collected from a patient.”</p><div class="reviewer"><div class="avatar">P</div><div><strong>Patient Name</strong><small>Verified patient review</small></div></div></div>
+<div class="card"><div class="stars">★★★★★</div><p>“Use real patient feedback here to help visitors understand the clinic experience.”</p><div class="reviewer"><div class="avatar">P</div><div><strong>Patient Name</strong><small>Verified patient review</small></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<div class="container booking-grid">
+<div>
+<small style="color:#ff8888;font-weight:800;letter-spacing:1.5px;text-transform:uppercase">Appointment</small>
+<h2>Ready to take care of your health?</h2>
+<p>Submit an appointment enquiry and the details will be prepared as a WhatsApp message to the clinic.</p>
+<div class="contact"><div>📞<small>Call the clinic</small><strong>09288350401</strong></div><div>📍<small>Location</small><strong>Sector 4, Bokaro Steel City</strong></div><div>💬<small>WhatsApp</small><strong>Appointment enquiry available</strong></div></div>
+</div>
+<div class="form">
+<h3>Request an Appointment</h3><p>Fill in your details. You will be redirected to WhatsApp.</p>
+<form id="form"><div class="form-grid">
+<div><label>Full Name *</label><input id="name" required placeholder="Your name"></div>
+<div><label>Phone Number *</label><input id="phone" type="tel" required placeholder="Your phone number"></div>
+<div><label>Preferred Date *</label><input id="date" type="date" required></div>
+<div><label>Preferred Time</label><select id="time"><option value="">Select time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+<div class="full"><label>Reason for Visit</label><textarea id="reason" placeholder="Briefly describe your appointment requirement"></textarea></div>
+</div><button class="btn primary submit" type="submit">💬 Request Appointment on WhatsApp</button><div class="disclaimer">This is an appointment enquiry and does not guarantee an appointment until confirmed by the clinic.</div></form>
+</div>
+</div>
+</section>
+
+<section class="location" id="location">
+<div class="container">
+<div class="heading"><small>Find Us</small><h2>Visit Dr. Amrish Clinic</h2><p>Conveniently located near The Bokaro Mall Road, Sector 4.</p></div>
+<div class="location-grid">
+<div class="location-card"><h3>📍 Clinic Address</h3><div class="address">JB-13, behind JITENDRA CINEMA HALL, near The Bokaro Mall Road, Sector 4, Bokaro Steel City, Jharkhand 827004</div><div class="plus">Plus Code:<br>M582+F3 Bokaro Steel City, Jharkhand</div><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=M582%2BF3%20Bokaro%20Steel%20City%2C%20Jharkhand">📍 Get Directions</a><br><br><a class="btn secondary" href="tel:+919288350401">📞 09288350401</a></div>
+<div class="location-card"><h3>🗺️ Find the Clinic</h3><iframe class="map" src="https://www.google.com/maps?q=M582%2BF3%20Bokaro%20Steel%20City%2C%20Jharkhand&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer"><div class="container">
+<div class="footer-grid"><div><h3>Dr. Amrish <span style="color:#ff7777">Clinic & Heart Centre</span></h3><p>Website demo for Dr. Amrish Clinic and Heart Centre, Sector 4, Bokaro Steel City.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#booking">Appointment</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>📞 <a href="tel:+919288350401">09288350401</a></li><li>📍 Sector 4, Bokaro</li><li>Jharkhand 827004</li></ul></div></div>
+<div class="copyright"><span>© <span id="year"></span> Dr. Amrish Clinic and Heart Centre.</span><span>Website Demo</span></div>
+</div></footer>
+
+<a class="whatsapp" target="_blank" rel="noopener" href="https://wa.me/919288350401?text=Hello%20Dr.%20Amrish%20Clinic%20and%20Heart%20Centre%2C%20I%20would%20like%20to%20make%20an%20appointment.">💬</a>
+
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.onclick=()=>links.classList.toggle('active');
+document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>links.classList.remove('active'));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('date').min=new Date().toISOString().split('T')[0];
+
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const date=document.getElementById('date').value;
+ const time=document.getElementById('time').value||'Not specified';
+ const reason=document.getElementById('reason').value.trim()||'Not specified';
+ const formatted=new Date(date+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'long',year:'numeric'});
+ const msg=`Hello Dr. Amrish Clinic and Heart Centre,
+
+I would like to request an appointment.
+
+Patient Name: ${name}
+Phone Number: ${phone}
+Preferred Date: ${formatted}
+Preferred Time: ${time}
+Reason for Visit: ${reason}
+
+Please let me know the available appointment time.
+
+Thank you.`;
+ window.open('https://wa.me/919288350401?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
