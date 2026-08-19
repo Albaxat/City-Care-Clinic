@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Amrish Clinic & Heart Centre | Premier Cardiology in Bokaro</title>
+  <meta name="description" content="Advanced cardiac care & clinical consultations in Sector 4, Bokaro Steel City. Book in-clinic or telemedicine appointments easily.">
+  
+  <!-- Modern Font & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #0056b3;
+      --primary-dark: #003875;
+      --primary-light: #e8f2fc;
+      --accent: #e63946;
+      --accent-soft: #ffeff0;
+      --dark: #0f172a;
+      --slate: #334155;
+      --muted: #64748b;
+      --light-bg: #f8fafc;
+      --border: #e2e8f0;
+      --white: #ffffff;
+      --radius: 16px;
+      --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.05);
+      --shadow-md: 0 12px 24px -4px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 35px -5px rgba(0, 86, 179, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--slate);
+      background: #ffffff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+
+    /* Top Emergency Bar */
+    .top-bar {
+      background: var(--dark);
+      color: #94a3b8;
+      padding: 10px 0;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .top-bar a { color: #f8fafc; font-weight: 600; }
+    .top-bar a:hover { color: var(--accent); }
+
+    /* Modern Sticky Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+    .nav {
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      font-size: 20px;
+      letter-spacing: -0.5px;
+    }
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), #ff5c6a);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: 0 8px 16px rgba(230, 57, 70, 0.25);
+    }
+    .logo small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff !important;
+      box-shadow: 0 4px 14px rgba(0, 86, 179, 0.3);
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 86, 179, 0.4);
+    }
+    .btn-accent {
+      background: var(--accent);
+      color: #fff !important;
+      box-shadow: 0 4px 14px rgba(230, 57, 70, 0.3);
+    }
+    .btn-accent:hover {
+      background: #cf2230;
+      transform: translateY(-2px);
+    }
+    .menu-btn {
+      display: none;
+      background: var(--light-bg);
+      border: 1px solid var(--border);
+      color: var(--dark);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 80px 0 90px;
+      background: radial-gradient(circle at top right, #f0f7ff, #ffffff 70%);
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 50px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 30px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+    }
+    .hero h1 {
+      font-size: clamp(38px, 5vw, 56px);
+      line-height: 1.15;
+      color: var(--dark);
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: -1.5px;
+    }
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 35px;
+      max-width: 540px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 30px;
+      margin-top: 40px;
+      padding-top: 30px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-stat h4 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--dark);
+    }
+    .hero-stat p {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Modern Hero Visual */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .visual-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 35px;
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      max-width: 440px;
+      position: relative;
+      overflow: hidden;
+    }
+    .pulse-heart-box {
+      width: 90px;
+      height: 90px;
+      border-radius: 20px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+      animation: heartbeat 2s infinite ease-in-out;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    .floating-pill {
+      position: absolute;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 12px 18px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: var(--shadow-md);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    .float-top { top: -15px; right: -15px; }
+    .float-bottom { bottom: -15px; left: -15px; }
+
+    /* Section Utilities */
+    section { padding: 90px 0; }
+    .bg-light { background: var(--light-bg); }
+    .section-head {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 55px;
+    }
+    .section-head span {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+    .section-head h2 {
+      font-size: 36px;
+      color: var(--dark);
+      font-weight: 800;
+      margin: 8px 0 12px;
+      letter-spacing: -1px;
+    }
+    .section-head p { color: var(--muted); font-size: 15px; }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(0, 86, 179, 0.2);
+    }
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      margin-bottom: 20px;
+      transition: all 0.3s;
+    }
+    .service-card:hover .service-icon {
+      background: var(--primary);
+      color: #fff;
+    }
+    .service-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .doc-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 35px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    .doc-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .doc-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 32px;
+    }
+    .checklist {
+      list-style: none;
+      margin: 25px 0 35px;
+    }
+    .checklist li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--dark);
+    }
+    .checklist li i {
+      color: #10b981;
+      font-size: 16px;
+    }
+
+    /* Reviews Section */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .review-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .stars { color: #f59e0b; margin-bottom: 15px; font-size: 14px; }
+    .review-text {
+      font-size: 14px;
+      color: #475569;
+      font-style: italic;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+    .patient-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+    .p-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--light-bg);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .patient-meta h5 { font-size: 14px; color: var(--dark); font-weight: 700; margin: 0; }
+    .patient-meta span { font-size: 11px; color: var(--muted); display: block; }
+
+    /* Appointment Section */
+    .booking-section {
+      background: linear-gradient(135deg, var(--dark), #0d2346);
+      color: #ffffff;
+      padding: 90px 0;
+    }
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .booking-card {
+      background: #ffffff;
+      color: var(--dark);
+      padding: 40px;
+      border-radius: 24px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .full-width { grid-column: 1 / -1; }
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+    }
+
+    /* Consultation Type Toggle */
+    .type-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .type-btn {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s;
+      background: #fff;
+    }
+    .type-btn.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    /* Location Section */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 30px;
+    }
+    .location-box {
+      background: #ffffff;
+      padding: 35px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border-radius: var(--radius);
+      border: 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #091322;
+      color: #94a3b8;
+      padding: 70px 0 30px;
+      font-size: 14px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 0.8fr;
+      gap: 50px;
+      padding-bottom: 50px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-col h4 { color: #fff; margin-bottom: 18px; font-weight: 700; }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a:hover { color: #fff; }
+
+    /* Sticky WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      z-index: 999;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      transition: transform 0.2s;
+    }
+    .floating-wa:hover { transform: scale(1.1); }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 900px) {
+      .hero-grid, .about-grid, .booking-grid, .location-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 30px;
+        flex-direction: column;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+      .nav-links.active { display: flex; }
+      .menu-btn { display: block; }
+      .hero { padding: 50px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div><i class="fa-solid fa-heart-pulse text-danger"></i> Dedicated Heart & Preventive Care | Bokaro Steel City</div>
+      <div><a href="tel:+919288350401"><i class="fa-solid fa-phone"></i> Direct Line: +91 92883 50401</a></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-stethoscope"></i></div>
+        <div>Dr. Amrish<small>Clinic & Heart Centre</small></div>
+      </a>
+
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle Navigation"><i class="fa-solid fa-bars"></i></button>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Clinic</a>
+        <a href="#reviews">Patient Stories</a>
+        <a href="#location">Find Us</a>
+        <a href="#booking" class="btn btn-accent"><i class="fa-solid fa-calendar-check"></i> Book Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge"><i class="fa-solid fa-award"></i> Trusted Cardiology Clinic in Sector 4</div>
+          <h1>Advanced Heart Care, <span>Personalized For You.</span></h1>
+          <p>Comprehensive cardiac consultations, ECG diagnostics, and chronic hypertension management delivered with empathy in Bokaro Steel City.</p>
+          
+          <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+            <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-plus"></i> Request Appointment</a>
+            <a href="tel:+919288350401" class="btn" style="background:#fff; border:1px solid var(--border); color:var(--dark)"><i class="fa-solid fa-phone"></i> Call Clinic</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h4>15+</h4>
+              <p>Years Clinical Exp.</p>
+            </div>
+            <div class="hero-stat">
+              <h4>10k+</h4>
+              <p>Patients Consulted</p>
+            </div>
+            <div class="hero-stat">
+              <h4>4.9 ★</h4>
+              <p>Patient Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-pill float-top"><i class="fa-solid fa-shield-heart" style="color:var(--accent)"></i> Emergency Consult Support</div>
+          <div class="visual-card">
+            <div class="pulse-heart-box">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3 style="text-align: center; color: var(--dark); margin-bottom: 8px;">Dr. Amrish Clinic</h3>
+            <p style="text-align: center; font-size: 13px; color: var(--muted);">Sector 4, Bokaro Steel City (Near Bokaro Mall Road)</p>
+            <hr style="margin: 20px 0; border: none; border-top: 1px solid var(--border);">
+            <div style="font-size: 13px; display: flex; justify-content: space-between; color: var(--slate);">
+              <span><i class="fa-solid fa-clock"></i> Timings:</span>
+              <strong>Mon - Sat (10 AM - 7 PM)</strong>
+            </div>
+          </div>
+          <div class="floating-pill float-bottom"><i class="fa-solid fa-circle-check" style="color:#10b981"></i> Verified Doctors</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-light">
+      <div class="container">
+        <div class="section-head">
+          <span>Clinical Excellence</span>
+          <h2>Specialized Health Services</h2>
+          <p>Modern diagnostics and therapeutic guidance tailored to your cardiovascular health.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-heartbeat"></i></div>
+            <h3>Cardiac Consultation</h3>
+            <p>Comprehensive clinical assessment for chest pain, palpitations, shortness of breath, and cardiovascular risk profiling.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-wave-square"></i></div>
+            <h3>12-Lead ECG Diagnostics</h3>
+            <p>On-site high-precision electrocardiograms with immediate interpretation for rhythm and ischaemic changes.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3>Hypertension Management</h3>
+            <p>Customized treatment roadmaps and continuous blood pressure monitoring to protect heart and kidney function.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-person-walking"></i></div>
+            <h3>Preventive Heart Screenings</h3>
+            <p>Proactive checkups focusing on cholesterol, metabolic health, and early detection of coronary artery disease.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-file-medical"></i></div>
+            <h3>Post-Operative Follow-Up</h3>
+            <p>Dedicated post-angioplasty and post-bypass consultation, medication adjustments, and recovery guidance.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-notes-medical"></i></div>
+            <h3>General Physician Care</h3>
+            <p>Diagnosis and treatment for acute illnesses, seasonal infections, diabetes, and metabolic wellness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container about-grid">
+        <div class="doc-card">
+          <div class="doc-info">
+            <div class="doc-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+            <div>
+              <h3 style="color:var(--dark); font-size:20px;">Dr. Amrish Clinic</h3>
+              <p style="color:var(--accent); font-weight:700; font-size:13px;">Senior Consultant & Heart Specialist</p>
+            </div>
+          </div>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+            Providing patient-first clinical cardiology with high standard protocols. Committed to transparent diagnoses and affordable healthcare for the Bokaro community.
+          </p>
+          <div style="margin-top:20px; background:var(--light-bg); padding:15px; border-radius:12px; font-size:13px;">
+            <strong>📍 Clinic Address:</strong> JB-13, Behind Jitendra Cinema, Sector 4, Bokaro Steel City.
+          </div>
+        </div>
+
+        <div>
+          <span style="color:var(--accent); font-weight:800; font-size:12px; text-transform:uppercase;">Why Patients Choose Us</span>
+          <h2 style="font-size: 34px; color: var(--dark); font-weight: 800; margin: 10px 0 20px;">Dedicated to Healing with Precision & Empathy.</h2>
+          <p style="color: var(--muted); font-size: 15px; margin-bottom: 20px;">
+            We focus on individualized care plans. Rather than generic prescriptions, every patient gets detailed clinical evaluations and lifestyle roadmaps.
+          </p>
+
+          <ul class="checklist">
+            <li><i class="fa-solid fa-circle-check"></i> Minimal Waiting Time with Prior Scheduled Appointments</li>
+            <li><i class="fa-solid fa-circle-check"></i> Modern, Hygienic & Patient-Friendly Consultation Rooms</li>
+            <li><i class="fa-solid fa-circle-check"></i> Instant WhatsApp Booking Confirmation & Reminders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Convenient Location Near Bokaro Mall Road</li>
+          </ul>
+
+          <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Your Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Reviews (Indian Context) -->
+    <section id="reviews" class="bg-light">
+      <div class="container">
+        <div class="section-head">
+          <span>Real Patient Feedback</span>
+          <h2>Stories of Recovery & Trust</h2>
+          <p>Read experiences from patients across Bokaro Steel City and nearby regions.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Visited Dr. Amrish for my father's prolonged high blood pressure. Doctor gave sufficient time, listened patiently to all previous medical history, and avoided unnecessary tests. Highly recommended clinic in Sector 4."
+              </p>
+            </div>
+            <div class="patient-meta">
+              <div class="p-avatar">RK</div>
+              <div>
+                <h5>Rajesh Kumar Singh</h5>
+                <span>Sector 4, Bokaro • Verified Patient</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Had sudden chest discomfort and rushed for an ECG. The clinic staff and doctor were very prompt. The diagnosis was accurate and the medication gave immediate relief. Clean environment and polite staff."
+              </p>
+            </div>
+            <div class="patient-meta">
+              <div class="p-avatar">AD</div>
+              <div>
+                <h5>Ananya Dutta</h5>
+                <span>Chas, Bokaro • Verified Patient</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Bahut accha experience raha. Doctor saab explain karte hain ki dikkat kya hai aur lifestyle changes kaise karne hain. Booking process WhatsApp ke through bohot easy tha."
+              </p>
+            </div>
+            <div class="patient-meta">
+              <div class="p-avatar">MS</div>
+              <div>
+                <h5>Manoj Sharma</h5>
+                <span>Sector 6, Bokaro • Verified Patient</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Form -->
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div>
+          <span style="color: #ff8585; font-weight: 800; font-size: 12px; text-transform: uppercase;">Fast-Track Appointment</span>
+          <h2 style="font-size: 38px; font-weight: 800; margin: 10px 0 20px; line-height: 1.2;">Schedule Your Appointment Today</h2>
+          <p style="color: #cbd5e1; font-size: 15px; margin-bottom: 30px;">
+            Book online and receive prompt confirmation directly on WhatsApp. No more long clinic queue wait-times.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; gap: 15px; align-items: center;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.1); display: grid; place-items: center;">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <small style="color: #94a3b8; display: block;">Call For Assistance</small>
+                <strong>+91 92883 50401</strong>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 15px; align-items: center;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.1); display: grid; place-items: center;">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <small style="color: #94a3b8; display: block;">Location</small>
+                <strong>Sector 4, Bokaro Steel City, Jharkhand</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <h3 style="font-size: 22px; font-weight: 800; margin-bottom: 6px; color: var(--dark);">Book Clinic Visit</h3>
+          <p style="font-size: 13px; color: var(--muted); margin-bottom: 20px;">Fill out this form to connect directly via WhatsApp.</p>
+
+          <div class="type-toggle">
+            <div class="type-btn active" onclick="selectType(this, 'In-Clinic Visit')"><i class="fa-solid fa-house-medical"></i> In-Clinic Visit</div>
+            <div class="type-btn" onclick="selectType(this, 'Tele-Consultation')"><i class="fa-solid fa-video"></i> Video Consult</div>
+          </div>
+
+          <form id="appointmentForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Patient Name *</label>
+                <input type="text" id="pName" class="form-control" placeholder="e.g. Ramesh Verma" required>
+              </div>
+              <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" id="pPhone" class="form-control" placeholder="e.g. 9876543210" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Preferred Date *</label>
+                <input type="date" id="pDate" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label>Preferred Slot *</label>
+                <select id="pSlot" class="form-control" required>
+                  <option value="">Select Time Window</option>
+                  <option value="Morning (10:00 AM - 01:00 PM)">Morning (10:00 AM - 01:00 PM)</option>
+                  <option value="Evening (04:30 PM - 07:30 PM)">Evening (04:30 PM - 07:30 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group full-width" style="margin-bottom: 18px;">
+              <label>Reason for Visit / Health Problem</label>
+              <textarea id="pReason" class="form-control" rows="2" placeholder="e.g. High BP follow-up, ECG, Chest pain consultation"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%; justify-content: center; padding: 14px;">
+              <i class="fa-brands fa-whatsapp" style="font-size: 18px;"></i> Confirm via WhatsApp
+            </button>
+            <p style="text-align: center; font-size: 11px; color: var(--muted); margin-top: 10px;">
+              🔒 Instant WhatsApp booking • No advance registration fee required
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="bg-light">
+      <div class="container">
+        <div class="section-head">
+          <span>Find Us Easily</span>
+          <h2>Clinic Location & Hours</h2>
+          <p>Located conveniently in Sector 4 with ample parking and accessibility.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-box">
+            <h3 style="color:var(--dark); margin-bottom: 15px; font-size: 20px;"><i class="fa-solid fa-map-pin" style="color:var(--accent);"></i> Address</h3>
+            <p style="color: var(--slate); font-size: 14px; margin-bottom: 20px; line-height: 1.7;">
+              <strong>Dr. Amrish Clinic & Heart Centre</strong><br>
+              JB-13, Behind JITENDRA CINEMA HALL,<br>
+              Near The Bokaro Mall Road, Sector 4,<br>
+              Bokaro Steel City, Jharkhand - 827004.
+            </p>
+
+            <h4 style="color:var(--dark); font-size: 16px; margin-bottom: 8px;">Clinic Timings</h4>
+            <p style="color: var(--muted); font-size: 13px; margin-bottom: 24px;">
+              <strong>Monday - Saturday:</strong> 10:00 AM – 01:30 PM | 04:30 PM – 07:30 PM<br>
+              <strong>Sunday:</strong> Emergency / Prior Appointment Only
+            </p>
+
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="https://www.google.com/maps/search/?api=1&query=M582%2BF3%20Bokaro%20Steel%20City%2C%20Jharkhand" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+              </a>
+              <a href="tel:+919288350401" class="btn" style="background:#fff; border:1px solid var(--border); color:var(--dark)">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <iframe class="map-frame" src="https://www.google.com/maps?q=M582%2BF3%20Bokaro%20Steel%20City%2C%20Jharkhand&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 style="color:#fff; font-size: 20px; margin-bottom: 12px;">Dr. Amrish Clinic & Heart Centre</h3>
+          <p style="font-size: 13px; line-height: 1.7; max-width: 320px;">
+            Providing reliable and compassionate cardiovascular care in Bokaro Steel City. Dedicated to promoting heart health and preventive lifestyle care.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#about">About the Clinic</a></li>
+            <li><a href="#reviews">Patient Reviews</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Clinic Contact</h4>
+          <p style="font-size: 13px; line-height: 1.7;">
+            <i class="fa-solid fa-phone"></i> +91 92883 50401<br>
+            <i class="fa-solid fa-location-dot"></i> Sector 4, Bokaro Steel City<br>
+            Jharkhand 827004
+          </p>
+        </div>
+      </div>
+      <div style="text-align: center; padding-top: 30px; font-size: 12px; color: #64748b;">
+        © <span id="currentYear"></span> Dr. Amrish Clinic & Heart Centre. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Action -->
+  <a class="floating-wa" href="https://wa.me/919288350401?text=Hello%20Dr.%20Amrish%20Clinic%2C%20I%20have%20an%20inquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript -->
+  <script>
+    // Navigation toggle
+    const menuBtn = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navMenu');
+    menuBtn.onclick = () => navLinks.classList.toggle('active');
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.onclick = () => navLinks.classList.remove('active');
+    });
+
+    // Set dynamic year and prevent past date booking
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    document.getElementById('pDate').min = new Date().toISOString().split('T')[0];
+
+    // Consultation Type Selector
+    let selectedConsultType = "In-Clinic Visit";
+    function selectType(element, type) {
+      document.querySelectorAll('.type-btn').forEach(btn => btn.classList.remove('active'));
+      element.classList.add('active');
+      selectedConsultType = type;
+    }
+
+    // Appointment WhatsApp Redirect
+    document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('pName').value.trim();
+      const phone = document.getElementById('pPhone').value.trim();
+      const date = document.getElementById('pDate').value;
+      const slot = document.getElementById('pSlot').value;
+      const reason = document.getElementById('pReason').value.trim() || 'General Consultation';
+
+      const formattedDate = new Date(date + 'T00:00:00').toLocaleDateString('en-IN', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric'
+      });
+
+      const message = `*NEW APPOINTMENT REQUEST*\n-------------------------------\n` +
+        `👤 *Patient Name:* ${name}\n` +
+        `📞 *Contact Number:* ${phone}\n` +
+        `🏥 *Consultation Type:* ${selectedConsultType}\n` +
+        `📅 *Requested Date:* ${formattedDate}\n` +
+        `⏰ *Preferred Slot:* ${slot}\n` +
+        `📝 *Reason/Symptoms:* ${reason}\n` +
+        `-------------------------------\n` +
+        `_Please confirm slot availability._`;
+
+      const whatsappUrl = `https://wa.me/919288350401?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
